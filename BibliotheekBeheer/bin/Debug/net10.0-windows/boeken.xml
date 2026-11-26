@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<bibliotheek>
+	<boek id="1">
+		<titel>De Hobbit</titel>
+		<auteur>J.R.R. Tolkien</auteur>
+		<jaar>1937</jaar>
+		<genre>Fantasy</genre>
+		<beschikbaar>true</beschikbaar>
+	</boek>
+	<boek id="2">
+		<titel>1984</titel>
+		<auteur>George Orwell</auteur>
+		<jaar>1949</jaar>
+		<genre>Sciencefiction</genre>
+		<beschikbaar>false</beschikbaar>
+	</boek>
+	<boek id="3">
+		<titel>The Hunger Games</titel>
+		<auteur>Suzanne Collins</auteur>
+		<jaar>2008</jaar>
+		<genre>Sciencefiction</genre>
+		<beschikbaar>false</beschikbaar>
+	</boek>
+	<boek id="4">
+		<titel>IT</titel>
+		<auteur>Stephen King</auteur>
+		<jaar>1986</jaar>
+		<genre>Horror</genre>
+		<beschikbaar>true</beschikbaar>
+	</boek>
+	<boek id="5">
+		<titel>Harry Potter</titel>
+		<auteur>J.K. Rowling</auteur>
+		<jaar>1997</jaar>
+		<genre>Fantasy</genre>
+		<beschikbaar>true</beschikbaar>
+	</boek>
+</bibliotheek>
