@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\kythana.mertens\\OneDrive - College O.-L.-V.-ten-Doorn\\2026-2027\\applicaties ontwikkelen\\OefeningStudie\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1E2A5DEA-2421-4B9A-B2E9-0B241578B2A8}|BibliotheekBeheer\\BibliotheekBeheer.csproj|c:\\users\\kythana.mertens\\onedrive - college o.-l.-v.-ten-doorn\\2026-2027\\applicaties ontwikkelen\\oefeningstudie\\bibliotheekbeheer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{1E2A5DEA-2421-4B9A-B2E9-0B241578B2A8}|BibliotheekBeheer\\BibliotheekBeheer.csproj|solutionrelative:bibliotheekbeheer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{130AB3D5-1D37-D28C-E578-8B578B102C96}|BibliotheekBeheer\\BibliotheekBeheer.csproj|c:\\users\\kythana.mertens\\onedrive - college o.-l.-v.-ten-doorn\\2026-2027\\applicaties ontwikkelen\\oefeningstudie\\bibliotheekbeheer\\boeken.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{130AB3D5-1D37-D28C-E578-8B578B102C96}|BibliotheekBeheer\\BibliotheekBeheer.csproj|solutionrelative:bibliotheekbeheer\\boeken.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{130AB3D5-1D37-D28C-E578-8B578B102C96}|BibliotheekBeheer\\BibliotheekBeheer.csproj|c:\\users\\kythana.mertens\\onedrive - college o.-l.-v.-ten-doorn\\2026-2027\\applicaties ontwikkelen\\oefeningstudie\\bibliotheekbeheer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{130AB3D5-1D37-D28C-E578-8B578B102C96}|BibliotheekBeheer\\BibliotheekBeheer.csproj|solutionrelative:bibliotheekbeheer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,6 +27,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "boeken.xml",
+              "DocumentMoniker": "C:\\Users\\kythana.mertens\\OneDrive - College O.-L.-V.-ten-Doorn\\2026-2027\\applicaties ontwikkelen\\OefeningStudie\\BibliotheekBeheer\\boeken.xml",
+              "RelativeDocumentMoniker": "BibliotheekBeheer\\boeken.xml",
+              "ToolTip": "C:\\Users\\kythana.mertens\\OneDrive - College O.-L.-V.-ten-Doorn\\2026-2027\\applicaties ontwikkelen\\OefeningStudie\\BibliotheekBeheer\\boeken.xml",
+              "RelativeToolTip": "BibliotheekBeheer\\boeken.xml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAswCIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-11-26T14:59:45.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\kythana.mertens\\OneDrive - College O.-L.-V.-ten-Doorn\\2026-2027\\applicaties ontwikkelen\\OefeningStudie\\BibliotheekBeheer\\Form1.cs",
               "RelativeDocumentMoniker": "BibliotheekBeheer\\Form1.cs",
